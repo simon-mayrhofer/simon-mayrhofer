@@ -33,7 +33,6 @@ simon mayrhofer · graz, austria · open for the right collabs
 umyn/             be umyn — the human-first health app, from zero to product                    @umynapp
 myDTA/            operating system for Dolomiten Tennis Academy — 10k+ bookings, built solo
 veloom/           wordpress everywhere — wp as an api-first content layer                      @getveloom  [side project]
-design.engineer/  category-defining brand systems — from identity to interface, shipped
 ```
 
 <br />
